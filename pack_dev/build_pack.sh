@@ -9,7 +9,7 @@
 # This script was written for Linux. Windows users might have to use WSL to get this to work or port it to Powershell somehow.
 
 # Change this to whatever you want the pack version to be
-pack_version="1.20.5-RC1"
+pack_version="1.21_TEASER_1"
 
 # Name of the zip file (Do NOT include any file extensions! That will be handled by the script, mainly because I wanted to be able to build .jar files as well for Pointblank: Jelly)
 zip_name="Cyberpunk_2077_Guns_Pack"
@@ -28,7 +28,7 @@ rifles=("cp2077_militech_m179_achilles" "cp2077_militech_m179_achilles_xmod2" "c
 
 snipers=("cp2077_nokota_ndi_osprey" "cp2077_techtronika_spt32_grad" "cp2077_techtronika_spt32_grad_borzaya" "cp2077_techtronika_spt32_grad_buck" "cp2077_techtronika_spt32_grad_panam" "cp2077_techtronika_spt32_grad_sparky" "cp2077_tsunami_nekomata" "cp2077_tsunami_nekomata_breakthrough" "cp2077_tsunami_nekomata_foxhound" "cp2077_tsunami_rasetsu")
 
-shotguns=("cp2077_budget_arms_carnage" "cp2077_budget_arms_carnage_guts" "cp2077_budget_arms_carnage_judy" "cp2077_rostovic_db2_satara" "cp2077_rostovic_db2_satara_brick" "cp2077_rostovic_db2_testera" "cp2077_rostovic_db2_testera_leon" "cp2077_rostovic_db4_igla" "cp2077_rostovic_db4_igla_sovereign" "cp2077_rostovic_db4_palica")
+shotguns=("cp2077_budget_arms_carnage" "cp2077_budget_arms_carnage_guts" "cp2077_budget_arms_carnage_judy" "cp2077_militech_crusher" "cp2077_militech_crusher_amstaff" "cp2077_rostovic_db2_satara" "cp2077_rostovic_db2_satara_brick" "cp2077_rostovic_db2_testera" "cp2077_rostovic_db2_testera_leon" "cp2077_rostovic_db4_igla" "cp2077_rostovic_db4_igla_sovereign" "cp2077_rostovic_db4_palica")
 
 lmgs=("cp2077_ca_m2067_defender" "cp2077_ca_m2067_defender_kurt" "cp2077_ma_ma70_hb" "cp2077_ma_ma70_hb_xmod2" "cp2077_militech_mk31_hmg")
 

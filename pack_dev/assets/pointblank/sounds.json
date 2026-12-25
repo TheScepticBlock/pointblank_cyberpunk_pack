@@ -7366,5 +7366,159 @@
                 "stream": false
             }
         ]
+    },
+    "crusher_fire": {
+        "sounds": [
+            {
+                "name": "pointblank:crusher/crusher_fire1",
+                "volume": 2.0,
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_fire2",
+                "volume": 2.0,
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_fire3",
+                "volume": 2.0,
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_fire4",
+                "volume": 2.0,
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_fire5",
+                "volume": 2.0,
+                "stream": false
+            }
+        ]
+    },
+    "crusher_firemechanism": {
+        "sounds": [
+            {
+                "name": "pointblank:crusher/crusher_firemechanism1",
+                "volume": 0.25,
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_firemechanism2",
+                "volume": 0.25,
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_firemechanism3",
+                "volume": 0.25,
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_firemechanism4",
+                "volume": 0.25,
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_firemechanism5",
+                "volume": 0.25,
+                "stream": false
+            }
+        ]
+    },
+    "crusher_foley": {
+        "sounds": [
+            {
+                "name": "pointblank:crusher/crusher_foley1",
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_foley2",
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_foley3",
+                "stream": false
+            }
+        ]
+    },
+    "crusher_grab": {
+        "sounds": [
+            {
+                "name": "pointblank:crusher/crusher_grab1",
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_grab2",
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_grab3",
+                "stream": false
+            }
+        ]
+    },
+    "crusher_handlepull": {
+        "sounds": [
+            {
+                "name": "pointblank:crusher/crusher_handlepull1",
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_handlepull2",
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_handlepull3",
+                "stream": false
+            }
+        ]
+    },
+    "crusher_handlerelease": {
+        "sounds": [
+            {
+                "name": "pointblank:crusher/crusher_handlerelease1",
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_handlerelease2",
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_handlerelease3",
+                "stream": false
+            }
+        ]
+    },
+    "crusher_magin": {
+        "sounds": [
+            {
+                "name": "pointblank:crusher/crusher_magin1",
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_magin2",
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_magin3",
+                "stream": false
+            }
+        ]
+    },
+    "crusher_magout": {
+        "sounds": [
+            {
+                "name": "pointblank:crusher/crusher_magout1",
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_magout2",
+                "stream": false
+            },
+            {
+                "name": "pointblank:crusher/crusher_magout3",
+                "stream": false
+            }
+        ]
     }
 }

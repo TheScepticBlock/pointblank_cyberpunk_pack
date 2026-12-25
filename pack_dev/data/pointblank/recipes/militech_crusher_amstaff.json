@@ -1,0 +1,20 @@
+{
+  "type": "pointblank:default",
+  "ingredients": [
+    {
+      "count": 1,
+      "item": "pointblank:cp2077_militech_crusher"
+    },
+    {
+      "count": 3,
+      "item": "pointblank:guninternals"
+    },
+    {
+      "count": 5,
+      "item": "minecraft:red_dye"
+    }
+  ],
+  "result": {
+    "item": "pointblank:cp2077_militech_crusher_amstaff"
+  }
+}
